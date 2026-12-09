@@ -1,4 +1,5 @@
 import { Ink } from "./ink";
+import { KalshiReturn } from "./kalshi-return";
 
 export default function Home() {
   return (
@@ -8,11 +9,6 @@ export default function Home() {
           I create new ventures and products for Steve Levitt&apos;s{" "}
           <a href="https://risc.uchicago.edu">lab</a> (of{" "}
           <span className="italic">Freakonomics</span> fame).
-        </p>
-        <p>
-          Right now, I'm doing <a href="https://en.wikipedia.org/wiki/Natural_language_processing">NLP</a> research for 
-          foster care agencies and helping run a{" "}
-          <a href="https://thelevittlab.org">radical new school</a>.
         </p>
         <p>
           I&apos;ve worked as a machine learning engineer, an econ researcher, and
@@ -25,7 +21,8 @@ export default function Home() {
           <a href="https://en.wikipedia.org/wiki/Just-in-time_learning">
             just-in-time learning
           </a>
-          .
+          . I also trade using alt-data for fun, my live return on Kalshi is{" "}
+          <KalshiReturn />.
         </p>
       </Ink>
     </div>

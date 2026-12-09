@@ -92,7 +92,7 @@ export function BubbleCanvas({ children, enabled = true }: { children: ReactNode
   }
 
   const handlePointerDown = (event: ReactPointerEvent<HTMLElement>) => {
-    if (!enabled || event.button !== 0 || (event.target as Element).closest("a")) return;
+    if (!enabled || event.button !== 0 || (event.target as Element).closest("a, [data-no-bubble]")) return;
 
     event.preventDefault();
     event.currentTarget.setPointerCapture(event.pointerId);

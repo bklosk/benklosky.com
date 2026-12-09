@@ -216,6 +216,104 @@ body {
   margin-bottom: 0;
 }
 
+.kalshi-return {
+  --kalshi-accent: #15803d;
+  position: relative;
+  display: inline-block;
+  color: var(--kalshi-accent);
+  font-variant-numeric: tabular-nums;
+  mix-blend-mode: normal;
+}
+
+.kalshi-return--neg {
+  --kalshi-accent: #b91c1c;
+}
+
+.kalshi-return--loading {
+  opacity: 0.45;
+}
+
+.kalshi-return--muted {
+  color: var(--muted);
+}
+
+.kalshi-trigger {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  line-height: inherit;
+  cursor: default;
+  touch-action: manipulation;
+  text-decoration: underline dotted color-mix(in srgb, var(--kalshi-accent) 40%, transparent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.18em;
+}
+
+.kalshi-trigger:focus-visible {
+  outline: 2px solid #c96f45;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.kalshi-tooltip {
+  position: absolute;
+  top: calc(100% + 7px);
+  left: 50%;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  background: transparent;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -3px);
+  transition: opacity 150ms ease, transform 150ms ease;
+}
+
+.kalshi-return:hover .kalshi-tooltip,
+.kalshi-return:focus-within .kalshi-tooltip,
+.kalshi-return.is-open .kalshi-tooltip {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.kalshi-sparkline {
+  display: block;
+  overflow: visible;
+}
+
+.kalshi-baseline {
+  stroke: var(--foreground);
+  stroke-opacity: 0.16;
+  stroke-width: 1;
+  stroke-dasharray: 2 2.5;
+}
+
+.kalshi-line {
+  fill: none;
+  stroke: var(--kalshi-accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kalshi-dot {
+  fill: var(--kalshi-accent);
+}
+
+.kalshi-caption {
+  font-size: 0.625rem;
+  line-height: 1;
+  color: var(--muted);
+  opacity: 0.72;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+}
+
 .projects-content {
   user-select: none;
 }
