@@ -132,7 +132,9 @@ export function ShelfModel({ games, selectedId, matchedIds, searching, onSelect 
   const [shift, setShift] = useState(0);
   const [shadowTop, setShadowTop] = useState<number | null>(null);
   const zoomRef = useRef(zoom);
-  zoomRef.current = zoom;
+  useEffect(() => {
+    zoomRef.current = zoom;
+  }, [zoom]);
   const [dragging, setDragging] = useState(false);
   const [focusedIndex, setFocusedIndex] = useState<number | null>(null);
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);

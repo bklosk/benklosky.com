@@ -42,7 +42,7 @@ export default function ProjectsPage() {
       </Link>
       <p className="intro">
         <Ink>
-          <Link href="/shelf">An interactive model of my friend's kallax</Link>
+          <Link href="/shelf">An interactive model of my friend&apos;s kallax</Link>
         </Ink>
       </p>
       <Link href="/shelf" className="project-shot">
