@@ -6,7 +6,6 @@ import tennisPoster from "../../../public/tennis/clip-poster.webp";
 import makingStage from "./making-stage.webp";
 import { ProjectVideo } from "./project-video";
 import shelfStage from "./shelf-stage.jpg";
-import tasteStage from "./taste-stage.jpg";
 import "./projects.css";
 
 export const metadata: Metadata = {
@@ -16,14 +15,6 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <div className="projects-content">
-      <p className="intro">
-        <Ink>
-          <Link href="/taste">Understand your own taste in movies and art</Link>
-        </Ink>
-      </p>
-      <Link href="/taste" className="project-shot">
-        <Image src={tasteStage} alt="Claude Monet, Poppy Field" sizes="16rem" placeholder="blur" />
-      </Link>
       <p className="intro">
         <Ink>
           <Link href="/making">The things we make</Link>

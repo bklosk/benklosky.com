@@ -26,7 +26,7 @@ export function SiteShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
 
   const shelf = pathname === "/shelf";
-  const article = pathname === "/embeddings" || pathname === "/windborne" || pathname === "/making" || pathname === "/sorcerer";
+  const article = pathname === "/windborne" || pathname === "/making" || pathname === "/sorcerer";
   const home = pathname === "/";
 
   return (
